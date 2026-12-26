@@ -36,6 +36,9 @@ article{margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}
 article ul{margin-top:14px}
 /* 게임 대표 이미지: 제목 위, 칸 너비에 맞춰 16:9 */
 img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;margin-bottom:16px}
+/* 세로 포스터: 게임 그림과 같은 높이로 왼쪽에, 글은 오른쪽에 (폰에서는 위아래) */
+.poster img{aspect-ratio:auto}
+@media(min-width:641px){.poster{display:grid;grid-template-columns:39.14% minmax(0,1fr);gap:0 24px}.poster img{margin:0}}
 .list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px}
 .list li+li{margin-top:8px}
 span{color:var(--soft)}.list span{white-space:nowrap}
@@ -114,10 +117,14 @@ section{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:44px}
           <li><a class="x" href="https://x.com/project_KAMA_" aria-label="X @project_KAMA_">@project_KAMA_</a></li>
         </ul>
       </article>
-      <article class="last">
+      <article class="last poster">
+        <img src="images/daejeon-festival.jpg" width="900" height="1294" alt="">
+        <div>
         <h3 data-en="33rd Daejeon Contemporary Music Festival">제33회 대전현대음악제</h3>
-        <p data-en="Work presented at “Young Composers’ Night”">‘청년 작곡가의 밤’ 작품 발표</p>
-        <p><span data-en="Daejeon Arts Center, 2025.04">대전예술의전당, 2025.04</span></p>
+        <p data-en="‘Order and Chaos’ (violin, piano)">‘질서와 혼돈’ (바이올린, 피아노)</p>
+        <p data-en="Presented at Young Composers’ Night">청년 작곡가의 밤 작품 발표</p>
+        <p><span data-en="Hosted by 한국악회, supported by Daejeon Culture and Arts Foundation&lt;br>Ensemble Hall, Daejeon Arts Center, 2025.04">한국악회 주최, 대전문화재단 후원<br>대전예술의전당 앙상블홀, 2025.04</span></p>
+        </div>
       </article>
       </div>
       <div class="half">
